@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+   <head>
+    <title>Calculator</title>
+    <link rel="stylesheet" href="calculator.css">
+   </head> 
+   <body>
+    
+   <div class="contianer">
+    <div class="result-div">
+        <p class="js-showResult show-result">0</p>
+    </div>
+    
+
+    <div class="calculator-main">
+         <p class="add-feature">
+         <button class="js-recent" onclick="recentFun()">◷</button>
+        <button class="js-clear" onclick="popFun()">⌫</button>
+    </p>
+    <p>
+         <button class="js-reset" onclick="resetFun()">C</button>
+        <button class="js-parenthesis" onclick="createString('*(')">()</button>
+        <button class="js-percent" onclick="createString('')">%</button>
+         <button class="js-sign" onclick="createString('/')">/</button>
+    </p>
+    <p>
+        <button class="js-num" onclick="createString('7')">7</button>
+        <button class="js-num" onclick="createString('8')">8</button>
+        <button class="js-num" onclick="createString('9')">9</button>
+        <button class="js-sign" onclick="createString('*')">*</button>
+    </p>
+    <p>
+        <button class="js-num" onclick="createString('4')">4</button>
+        <button class="js-num" onclick="createString('5')">5</button>
+        <button class="js-num" onclick="createString('6')">6</button>
+        <button class="js-sign" onclick="createString('-')">-</button>
+    </p>
+    <p>
+        <button class="js-num" onclick="createString('1')">1</button>
+        <button class="js-num" onclick="createString('2')">2</button>
+        <button class="js-num" onclick="createString('3')">3</button>
+        <button class="js-sign" onclick="createString('+')">+</button>
+    </p>
+    <p>
+        <button class="js-negative" onclick="signConverFun()">+/-</button> 
+        <button class="js-num" onclick="createString('0')">0</button>
+        <button class="js-point" onclick="createString('.')">.</button>
+        <button class="js-equal" onclick="resultFun();">=</button>
+    </p>
+     <div class="js-show-recent show-recent">
+           
+    </div>
+        
+    </div>
+   </div>
+  
+        <script src="calculator.js">
+    </script>
+   </body>
+</html>

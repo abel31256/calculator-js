@@ -1,0 +1,109 @@
+
+*{
+    font-size: large;
+    
+}
+body{
+    display: flex;
+    
+   
+}
+.contianer{
+    height: 100vh;
+    position: relative;
+}
+.result-div{
+    width: 100px;
+    height: 80px;
+}
+.js-num{
+    
+    background-color: rgb(33, 32, 32);
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50px;
+    border: none;
+    
+}
+
+.js-point, .js-equal, .js-negative, .js-reset, .js-sign, .js-parenthesis, .js-percent{
+     width: 45px;
+    height: 45px;
+    border-radius: 50px;
+    border: none;
+}
+.add-feature{
+    display: flex;
+    max-width: 200px;
+    justify-content: space-between;
+    padding-left: 5px;
+    padding-right: 10px;
+
+}
+.js-clear{
+    background-color: black;
+    font-size: 18px;
+    border: none;
+    color: rgb(208, 208, 208);
+    padding: 0;
+}
+ .js-recent{
+     background-color: black;
+    border: none;
+    color: rgb(208, 208, 208);
+    font-size: 20px;
+    margin-top: 5px;
+
+ }
+.js-sign{
+    background-color: rgb(168, 164, 164);
+    
+}
+.js-negative, .js-point{
+    background-color: rgb(33, 32, 32);
+    color: white;
+    
+}
+.js-equal{
+    background-color: green;
+    color: white;
+}
+.js-parenthesis, .js-percent, .js-reset{
+     background-color: rgb(84, 83, 83);
+    color: white;
+    border: none;
+}
+
+ .show-result{
+    font-size: medium;
+    background-color: rgb(34, 33, 33);
+    position: absolute;
+    left: 50px;
+    height: 20px;
+    width: 170px;
+    margin: 0;
+    float: right;
+    z-index: 0;
+}
+
+.recent{
+    align-items: end;
+    background-color: rgb(34, 33, 33);
+    min-height: 1rem;
+    padding: 10px;
+}
+.show-recent{
+    display: none;
+}
+.contianer{
+    padding: 30px 50px 0;
+    color: white;
+    height: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: black;
+    justify-content: center;
+    border-radius: 15px;
+   
+}
